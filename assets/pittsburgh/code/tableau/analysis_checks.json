@@ -1,0 +1,65 @@
+{
+  "source": "EPA AQS parameter 88101 daily summaries, team Drive snapshot November 11 2026",
+  "annual_screened_records": 2152,
+  "stations": 6,
+  "case_records": 53,
+  "expected_case_cells": 54,
+  "baseline": {
+    "Avalon": {
+      "n": 9,
+      "mean": 14.3
+    },
+    "Lawrenceville": {
+      "n": 9,
+      "mean": 15.1
+    },
+    "Liberty": {
+      "n": 9,
+      "mean": 18.011111111111113
+    },
+    "North Braddock": {
+      "n": 9,
+      "mean": 15.011111111111111
+    },
+    "Parkway East Near-Road": {
+      "n": 9,
+      "mean": 14.566666666666666
+    },
+    "Clairton": {
+      "n": 9,
+      "mean": 13.71111111111111
+    }
+  },
+  "case": {
+    "Avalon": {
+      "n": 9,
+      "mean": 41.46666666666667,
+      "peak": 143.6
+    },
+    "Lawrenceville": {
+      "n": 8,
+      "mean": 48.3,
+      "peak": 153.2
+    },
+    "Liberty": {
+      "n": 9,
+      "mean": 37.94444444444444,
+      "peak": 110.1
+    },
+    "North Braddock": {
+      "n": 9,
+      "mean": 42.32222222222222,
+      "peak": 139.7
+    },
+    "Parkway East Near-Road": {
+      "n": 9,
+      "mean": 44.355555555555554,
+      "peak": 160.1
+    },
+    "Clairton": {
+      "n": 9,
+      "mean": 35.544444444444444,
+      "peak": 113.4
+    }
+  }
+}

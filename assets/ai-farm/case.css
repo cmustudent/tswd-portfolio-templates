@@ -1,0 +1,67 @@
+/* Extend the portfolio's existing capstone components; all additions are scoped. */
+.ai-farm .case-hero{grid-template-columns:1.05fr 1fr;gap:44px}
+.ai-farm .case-hero h1{font-size:clamp(42px,4.5vw,63px)}
+.ai-farm .case-hero figure{margin:0;min-width:0}
+.ai-farm .case-hero figure img{width:100%;border:1px solid #d6ddc9;border-radius:12px}
+.ai-farm .case-hero figcaption{font-size:11px}
+.ai-farm .case-meta{font-size:11px;gap:14px}
+.ai-farm .case-meta span{font-size:9px}
+.ai-farm .intro-sentence{font-size:20px;line-height:1.65;max-width:950px;margin:0}
+.ai-farm .intro-sentence strong{font-weight:600}
+.ai-farm .headline-stats{margin-bottom:0}
+.ai-farm .headline-stats strong{font-size:clamp(29px,3.5vw,45px);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.ai-farm .headline-stats span{max-width:none}
+.ai-farm .case-section>.section-heading>p{max-width:320px}
+.ai-farm .subheading{margin-top:46px}
+.ai-farm .flow{list-style:none;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin:30px 0}
+.ai-farm .flow li{padding:20px 17px;border:1px solid #d8ddcf;border-radius:8px;background:#faf8f2;position:relative}
+.ai-farm .flow span{font-size:10px;letter-spacing:1px;color:#79512d}
+.ai-farm .flow h3{font-size:18px;letter-spacing:-.3px;margin:10px 0}
+.ai-farm .flow p{font-size:12px;color:var(--muted);margin:0}
+.ai-farm .flow .authority-step{background:#242e28;color:var(--paper);border-color:#242e28}
+.ai-farm .flow .authority-step span{color:#efc390}
+.ai-farm .flow .authority-step p{color:#d4dbcd}
+.ai-farm .agent-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:32px 0}
+.ai-farm .agent-card{border:1px solid #d4dcca;border-radius:9px;background:#faf8f2;padding:28px;min-width:0}
+.ai-farm .agent-card .eyebrow{font-size:10px;color:#79512d;margin-bottom:16px}
+.ai-farm .agent-card h3{font-size:29px;margin-bottom:14px}
+.ai-farm .agent-card p,.ai-farm .agent-card li{font-size:13px;color:var(--muted)}
+.ai-farm .agent-card ul{padding-left:18px;margin-bottom:20px}
+.ai-farm .agent-card li{margin-bottom:10px}
+.ai-farm .agent-status{display:block;font-size:11px;padding-top:16px;border-top:1px solid var(--line);color:#79512d;font-weight:600}
+.ai-farm .interview-note{border-left:3px solid #bd8350;padding:22px 28px;background:#eee4d3;margin:28px 0 0}
+.ai-farm .interview-note .eyebrow{font-size:10px;margin-bottom:12px}
+.ai-farm .interview-note p:last-child{margin:0;font-size:16px;max-width:940px}
+.ai-farm .technical-copy{max-width:850px;color:var(--muted);font-size:15px}
+.ai-farm .role-panel>div,.ai-farm .two-columns>div{min-width:0}
+.ai-farm .workload-flow{display:flex;gap:14px;align-items:center;margin:28px 0}
+.ai-farm .workload-flow strong{flex:1;text-align:center;border:1px solid var(--line);border-radius:8px;padding:18px 10px;font-size:15px;background:#fffdf7;font-weight:600}
+.ai-farm .workload-flow .bottleneck{background:#edd6b8;border-color:#bd8350}
+.ai-farm .workload-flow span{color:#79512d}
+.ai-farm .comparison-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:28px 0}
+.ai-farm .comparison-grid article{padding:25px;background:#fffdf7;border:1px solid var(--line);border-radius:9px}
+.ai-farm .comparison-grid h3{font-size:23px}
+.ai-farm .comparison-grid p{font-size:13px;color:var(--muted);margin:0}
+.ai-farm .table-scroll{border-radius:8px;margin-block:25px}
+.ai-farm .table-scroll:focus-visible{outline:3px solid #8c4f18;outline-offset:4px}
+.ai-farm table{min-width:640px}
+.ai-farm .peak-sequence{list-style:none;padding:0;margin:28px 0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.ai-farm .peak-sequence li{border-top:2px solid #bd8350;padding-top:18px}
+.ai-farm .peak-sequence strong{display:block;font-family:var(--serif);font-size:42px;font-weight:400}
+.ai-farm .peak-sequence span{font-size:12px;color:var(--muted)}
+.ai-farm .delivery-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.ai-farm .delivery-grid h3{font-size:25px}
+.ai-farm .delivery-grid ul,.ai-farm .limitations-list{padding-left:20px;color:var(--muted);font-size:14px}
+.ai-farm .delivery-grid li,.ai-farm .limitations-list li{margin-bottom:12px}
+.ai-farm .limitations-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px}
+.ai-farm .limitations-list{margin-block:0}
+.ai-farm .stack-tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:26px 0}
+.ai-farm .stack-tags li{padding:7px 12px;border:1px solid #cad0bf;border-radius:4px;background:#f6f7f0;font-size:12px}
+.ai-farm .team-table tr.owner{background:#eee4d3}
+.ai-farm .closing-links{display:flex;gap:25px;flex-wrap:wrap;margin-top:25px}
+.ai-farm code{font-size:.92em;overflow-wrap:anywhere}
+@media(max-width:1000px){.ai-farm .flow{grid-template-columns:repeat(2,minmax(0,1fr))}.ai-farm .agent-grid{grid-template-columns:1fr}.ai-farm .agent-card{padding:25px}.ai-farm .agent-card ul{columns:2;column-gap:40px}.ai-farm .agent-card li{break-inside:avoid}.ai-farm .case-hero{gap:28px}}
+@media(max-width:760px){.ai-farm .case-hero{grid-template-columns:1fr}.ai-farm .case-meta{grid-template-columns:repeat(3,minmax(0,1fr));font-size:10px}.ai-farm .case-nav{gap:15px}.ai-farm .case-nav a:nth-child(2){display:inline}.ai-farm .intro-sentence{font-size:18px}.ai-farm .comparison-grid,.ai-farm .delivery-grid,.ai-farm .limitations-grid{grid-template-columns:1fr;gap:20px}.ai-farm .interview-note{padding:20px}.ai-farm .agent-card ul{columns:1}.ai-farm .flow li{padding:18px 14px}.ai-farm .peak-sequence{gap:12px}.ai-farm .peak-sequence strong{font-size:32px}.ai-farm .workload-flow{gap:7px}.ai-farm .workload-flow strong{padding:16px 5px;font-size:12px}.ai-farm .team-table{min-width:520px}}
+@media(max-width:480px){.ai-farm .workload-flow{flex-direction:column}.ai-farm .workload-flow strong{width:100%}.ai-farm .workload-flow>span{transform:rotate(90deg)}.ai-farm .site-header .brand>span:last-child{display:none}}
+@media(max-width:380px){.ai-farm .flow,.ai-farm .headline-stats{grid-template-columns:1fr}.ai-farm .case-nav{gap:10px;font-size:10px}.ai-farm .case-meta{grid-template-columns:1fr}.ai-farm .peak-sequence{grid-template-columns:1fr}.ai-farm .peak-sequence strong{font-size:38px}}
+@media print{.ai-farm .flow{grid-template-columns:repeat(5,1fr)}.ai-farm .agent-grid{grid-template-columns:1fr}.ai-farm .case-hero figure{max-width:500px}.ai-farm details>*{display:block!important}.ai-farm .agent-card,.ai-farm .note-card,.ai-farm .interview-note{break-inside:avoid}.ai-farm .table-scroll{overflow:visible}.ai-farm table{min-width:0}}

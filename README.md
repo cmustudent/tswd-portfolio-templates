@@ -1,112 +1,50 @@
-| [home page](https://cmustudent.github.io/tswd-portfolio-templates/) | [data viz examples](dataviz-examples) | [critique by design](critique-by-design) | [final project I](final-project-part-one) | [final project II](final-project-part-two) | [final project III](final-project-part-three) |
+# Shreyas Anand — Data, Design & Stories
 
-# TSWD-portfolio-templates
-These portfolio templates are for setting up your Telling Stories with Data site.  Edit these pages and add new ones as needed.   
-It's always helpful to keep track of your web URL.  Consider putting that somewhere on your page for easy reference: 
+My portfolio brings together data storytelling, analytics, applied AI, research, internships, public projects, and verified Google Coursera certificates.
 
-- Web page URL: https://cmustudent.github.io/tswd-portfolio-templates/
-- This repository: https://github.com/cmustudent/tswd-portfolio-templates/
+**[Explore the portfolio](https://anandshrey.github.io/Shreyas-Anand-portfolio/)**
 
-# Portfolio
-This is my public portfolio for Telling Stories with Data at CMU!  Here's where all my cool work will go.  You should probably hire me. 
+## Selected work
 
-# About me
-Hi!  I really like data.  And I like visualizations.  So I guess you can say that I like data visualizations!
+- **[The AI Farm / Shoptaki Capstone](https://anandshrey.github.io/Shreyas-Anand-portfolio/ai-farm/)** — A completed CMU MISM capstone: a governed, self-healing control plane for Smartchain microservices. Includes my Decision Agents deep-dive, architecture, contracts-first integration, a 45-run benchmark, measured results, limitations, team ownership, and interview notes. Agents propose; ActionGate and the platform own execution authority.
 
-# What I hope to learn
-All the things - obviously. Maybe I want to make a list of all the things.  If so, I can do so in Markdown like this: 
+- **[Pittsburgh Air Quality Capstone](https://anandshrey.github.io/Shreyas-Anand-portfolio/pittsburgh-air-quality/)** — A City of Pittsburgh ConsultingLab engagement covering air quality monitoring gaps, Tableau exploration, stakeholder research and nine practical recommendations. Includes five original team figures, archived presentation visuals, a packaged Tableau workbook, and documented Python/SQLite source code.
 
-1. List item #1
-2. List item #2
-3. List item #3
+- **[The Architecture of a Layover](https://anandshrey.github.io/Shreyas-Anand-portfolio/final-project-part-three)** — A story about what average scheduled waits hide, using historical flight listings, long-wait comparisons, and local clock time. Follow the process in [Part I](https://anandshrey.github.io/Shreyas-Anand-portfolio/final-project-part-one), [Part II](https://anandshrey.github.io/Shreyas-Anand-portfolio/final-project-part-two), and [Part III](https://anandshrey.github.io/Shreyas-Anand-portfolio/final-project-part-three).
+- **[Data visualization examples](https://anandshrey.github.io/Shreyas-Anand-portfolio/dataviz-examples)** — Four interactive Tableau views covering government debt, COVID-19 data, the financial crisis, and trust in news media.
+- **[Critique by Design](https://anandshrey.github.io/Shreyas-Anand-portfolio/critique-by-design)** — A critique and redesign of a car-brand dependability ranking, with wireframes, peer feedback, and a final ranked chart and country map.
+- **[Poverty Reduction and Social Policies](https://anandshrey.github.io/Shreyas-Anand-portfolio/poverty-reduction-social-policies)** — A team analysis of India's changing safety net and an individual memo proposing a measurable poverty-reduction pilot for Malawi.
 
-or...
+## About me
 
-- List item #1
-- List item #2
-- List item #3
+I'm pursuing a Master of Information Systems Management, specializing in Business Intelligence and Data Analytics, at Carnegie Mellon University's Heinz College. My interests span data visualization, AI and retrieval systems, cloud infrastructure, and deployment automation.
 
-# Portfolio
+It began in Carnegie Mellon's *Telling Stories with Data* course and now also covers my wider technical profile.
 
-# Examples
-You can keep this section for stuff from in-class demos or your other work, or remove it. 
+## Experience and projects
 
-## Assignment: [Visualizing overnment Debt](visualizing-government-debt)
-For this assignment, make sure you set up and link to a new page.  This page is linking to a new Markdown document called `visualizing-government-debt.md`.  For links to Markdown files in your repository, you can just include the name of the page without the `.md` extension. 
+The homepage now includes my internship and research history at Quadrant Technologies, Carnegie Mellon University, DRDO, Sopra Steria, Tech Mahindra, VIT Vellore, and GlobalCert. It also links to independent GitHub projects in NLP, cybersecurity, multimodal machine learning, churn, and bidding analysis. Independent projects are described separately from employer work. The BreachGuard card links to the live team demo, and Housing Market Assessment links to the team's public Tableau story. Two earlier Python experiments are also linked to their GitHub repositories.
 
-## Assignment 3&4: [Critique by Design](critique-by-design)
-For this assignment, make sure you set up and link to a new page.  This page is linking to a new Markdown document called `critique-by-design.md`.  
+## Internship work and research papers
 
-## Final project
-Here it might be helpful to include a high-level description of your final project. 
-[Part I](final-project-part-one)
-[Part II](final-project-part-two)
-Part III(final-project-part-three)
+The [internship project notes](https://anandshrey.github.io/Shreyas-Anand-portfolio/internships/) summarize each internship and the VIT research assistantship. The Quadrant Mel entry links to the live sign-in page and the public team repository. The internship page links to completion evidence for Tech Mahindra and GlobalCert, plus a distinct DRDO certificate for industrial training in August–November 2023. The Tech Mahindra public copy has its private address and internal associate ID removed. The homepage also links to the publisher pages for all three research papers.
 
----
-## Other stuff you can do (you can remove this section - it's just for your reference.)
+## Résumé
 
-### Changing text
+The [résumé viewer](https://anandshrey.github.io/Shreyas-Anand-portfolio/resume/) previews the unchanged August 2026 PDF and offers open and download actions.
 
-You can change text, like this: 
+## Certifications
 
-**Here's some bold** text.  Here's some *italic* text. Here's some ~~strikethrough~~ text. 
+The site links to my Google Data Analytics and Google Business Intelligence Professional Certificates, plus 11 completed course certificates, using Coursera verification pages.
 
-### Creating tables
+## Site maintenance
 
-You can build tables like this: 
+The homepage is `index.html`. Its styles and interactions are isolated in `assets/portfolio/`. Existing coursework pages use their original GitHub Pages rendering; the homepage assets do not apply to them. `404.html` recovers known obsolete navigation addresses and provides visible links for other missing pages.
 
-| Name         | Type of pet | Favority activity 1 | FA 2   | FA 3            | FA 4                                |
-|--------------|-------------|---------------------|--------|-----------------|-------------------------------------|
-| Eli          | cat         | Sleeping            | Eating | Being pet       | Plotting to overthow dog empire     |
-| Howard       | dog         | You                 | You    | You             | Eating                              |
-| Frankenstein | fish        | Swimming            | Eating | Blowing bubbles | Forgetting                          |
+The AI Farm case study is `ai-farm/index.html`, served at `ai-farm/`. It reuses the portfolio stylesheet and the existing capstone components in `assets/pittsburgh/case.css`, with additions scoped to `.ai-farm` in `assets/ai-farm/case.css`. Its local architecture SVG also appears in the homepage feature card. It adds no JavaScript or external image dependencies. Sponsor code, internal links, and private documents are not published.
 
-An easy-to-use template generator tool [can be found here](https://www.tablesgenerator.com/markdown_tables)
-
-You can use different headings, like this: 
-
-# Here's a large title (H1)
-## Here's a subtitle (H2)
-### ...and so on (H3)
-You get the idea - just don't forget the space between the # and your title.  `#Title` won't work, but `# Title` will. 
-
-### Adding images
-
-Here's an example of how to add an image to my portfolio.  
-
-![funny dog picture](funny-dog-unsplash.jpg)
-> Photo by <a href="https://unsplash.com/pt-br/@charlesdeluvio?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">charlesdeluvio</a> on <a href="https://unsplash.com/photos/K4mSJ7kc0As?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
-  
-
-Alternately, you can set the size of the image using just a bit of HTML: 
-
-<img src="funny-dog-unsplash.jpg" width="200"/>
-
-Remember that you'll need to upload the image into your repository, or include a link to the image somewhere else.  
-
-### Setting up a separate page
-
-So here's the code you'll need to add to your own site to create a second page. 
-
-1. First, create a new page in your repository (for example, dataviz1.md)
-2. Next, add a link to that page by inserting the following into your readme.md page:
-
-`[title](dataviz)` or `[dataviz](https://cmustudent.github.io/portfolio/dataviz.html)` or `[CMU](https://www.cmu.edu)`
-
-Any of those formats will work. Here's some examples of working links: 
-
-`[title](dataviz)` = [title](dataviz)  
-`[dataviz](https://cmustudent.github.io/portfolio/dataviz.html)` = [dataviz](https://cmustudent.github.io/portfolio/dataviz.html)  
-`[CMU](https://www.cmu.edu)` = [CMU](https://www.cmu.edu)   
-
-Make sure to check these from your publicly accessible URL to make sure they're working correctly (not from the preview tab). 
-
-Looking for more?  A nice Markdown guide [can be found here](https://www.markdownguide.org/cheat-sheet/)
-
-## References
-_List any references you used here._
+This is a static GitHub Pages repository with no package manifest or build/lint command. To preview it, serve the repository root with a static HTTP server and open `/ai-farm/`. When checking under the deployed project prefix, mount it at `/Shreyas-Anand-portfolio/` and verify the homepage card, case-study anchors, narrow-screen layout, and return navigation. Existing Markdown coursework routes are rendered by GitHub Pages.
 
 ## AI acknowledgements
-_If you used AI to help you complete this assignment (within the parameters of the instruction and course guidelines), detail your use of AI for this assignment here._
 
+Gemini assisted with the original profile text. OpenAI Codex assisted with the redesigned homepage's writing, layout, styling, and navigation recovery. Project pages retain their own disclosures.

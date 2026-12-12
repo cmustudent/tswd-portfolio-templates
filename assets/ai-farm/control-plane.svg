@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 680" role="img" aria-labelledby="title desc">
+  <title id="title">AI Farm: intelligence proposes, the platform acts</title>
+  <desc id="desc">Workload evidence informs Decision Agents. Agents send proposals to ActionGate, which checks policy, risk, simulation and approvals. The platform executes authorized scale and restart actions. Independent workload checks and reconciliation close the loop. The payment flow is Transaction to Compliance to Ledger.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M 32 0 L 0 0 0 32" fill="none" stroke="#d9dece" stroke-width="1"/></pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#79512d"/></marker>
+  </defs>
+  <rect width="960" height="680" rx="14" fill="#e7eadd"/>
+  <rect width="960" height="680" rx="14" fill="url(#grid)"/>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#242824">
+    <text x="48" y="48" font-size="14" letter-spacing="3">THE AI FARM / CONTROL PLANE</text>
+    <text x="48" y="100" font-family="Georgia, serif" font-size="35">Intelligence proposes. Authority stays separate.</text>
+    <rect x="48" y="140" width="260" height="132" rx="10" fill="#faf8f2" stroke="#c2c9b6"/>
+    <text x="70" y="173" font-size="13" letter-spacing="2" fill="#79512d">01 / EVIDENCE</text>
+    <text x="70" y="208" font-size="22">Sense + forecast</text>
+    <text x="70" y="243" font-size="16" fill="#5e665e">Health, demand, queue</text>
+    <rect x="348" y="140" width="564" height="132" rx="10" fill="#faf8f2" stroke="#c2c9b6"/>
+    <text x="372" y="173" font-size="13" letter-spacing="2" fill="#79512d">02 / MY FOCUS: DECISION AGENTS</text>
+    <text x="372" y="208" font-size="22">Scaler · Healer · Router</text>
+    <text x="372" y="243" font-size="16" fill="#5e665e">Bounded proposals · No Kubernetes credentials</text>
+    <path d="M 310 206 H 341" stroke="#79512d" stroke-width="2" marker-end="url(#arrow)"/>
+    <path d="M 630 274 V 308 H 480 V 334" fill="none" stroke="#79512d" stroke-width="2" marker-end="url(#arrow)"/>
+    <text x="647" y="310" font-size="14" fill="#79512d">proposal only</text>
+    <rect x="48" y="342" width="864" height="126" rx="10" fill="#242e28"/>
+    <text x="72" y="376" font-size="13" letter-spacing="2" fill="#efc390">03 / ACTIONGATE → PLATFORM EXECUTION</text>
+    <text x="72" y="411" font-size="23" fill="#faf8f2">Policy · Risk · Simulation · Required approval</text>
+    <text x="72" y="445" font-size="16" fill="#d4dbcd">Authorized SCALE + RESTART · Independent checks + reconciliation</text>
+    <path d="M 480 470 V 519" stroke="#79512d" stroke-width="2" marker-end="url(#arrow)"/>
+    <text x="499" y="501" font-size="14" fill="#79512d">governed actions</text>
+    <rect x="48" y="530" width="252" height="76" rx="8" fill="#faf8f2" stroke="#c2c9b6"/>
+    <rect x="352" y="530" width="256" height="76" rx="8" fill="#edd6b8" stroke="#bd8350"/>
+    <rect x="660" y="530" width="252" height="76" rx="8" fill="#faf8f2" stroke="#c2c9b6"/>
+    <text x="174" y="575" font-size="22" text-anchor="middle">Transaction</text>
+    <text x="480" y="561" font-size="22" text-anchor="middle">Compliance</text>
+    <text x="480" y="590" font-size="13" text-anchor="middle" fill="#79512d">INTENTIONAL BOTTLENECK</text>
+    <text x="786" y="575" font-size="22" text-anchor="middle">Ledger</text>
+    <path d="M 302 568 H 342 M 610 568 H 650" stroke="#79512d" stroke-width="2" marker-end="url(#arrow)"/>
+    <text x="48" y="647" font-size="14" fill="#5e665e">Workload evidence closes the loop. ROUTE logic exists; live routing was outside the final prototype.</text>
+  </g>
+</svg>
